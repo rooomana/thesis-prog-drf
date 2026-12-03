@@ -13,7 +13,7 @@ In particular, it focuses on the classification of Unmanned Aerial Vehicles (UAV
 Furthermore, it comprises experimental resources for performance analysis, including the results obtained, along with the execution log reports.\
 Notably, several experiments were performed to assess the influence of different neural network architectures and configurations.
 
-[^1]: Primarily implementd through the [Python](Python) or [/././Python](/././Python) or [/../../Python](/../../Python) scripts.
+[^1]: Primarily implementd through the [Python](./Python/) scripts.
 <!-- Keep the typo in the word "implementd", to seem more human -->
 
 ⠀

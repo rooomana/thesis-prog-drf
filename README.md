@@ -1,7 +1,3 @@
-> [!Caution]
-> Remember to organise (and perhaps delete) files in the repo.
-
-
 # Context
 ## Objective
 This work investigates the application of <ins>Deep Learning (DL) techniques for **drone detection and identification**</ins>.\

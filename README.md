@@ -21,7 +21,7 @@ This thesis was conducted at Iscte – University Institute of Lisbon and defend
 
 ⠀
 # Database
-> [!IMPORTANT]
+> [!Important]
 > This system leverages an existing database composed of recorded drone radio frequency signals instrumental for the classification of UAVs.
 > When using the DroneRF dataset, please acknowledge its original authors and cite the database accordingly.
 >
@@ -31,4 +31,8 @@ This thesis was conducted at Iscte – University Institute of Lisbon and defend
 It was originally introduced in the following publication:
 > M. F. Al-Sa’d, A. Al-Ali, A. Mohamed, T. Khattab, and A. Erbad, “RF-based drone detection and identification using deep learning approaches: An initiative towards a large open source drone database,” Future Generation Computer Systems, vol. 100, pp. 86–97, 2019. DOI: [10.1016/j.future.2019.05.007](https://doi.org/10.1016/j.future.2019.05.007)
 
-For further information regarding the dataset and its implementation, refer to the [DroneRF GitHub repository](https://github.com/Al-Sad/DroneRF).
+> [!Note]
+> The original software has been modified and adapted[^2] to support the experiments conducted as part of the aforementioned thesis.\
+> For further information regarding the dataset and its implementation, refer to the [DroneRF GitHub repository](https://github.com/Al-Sad/DroneRF).
+
+[^2]: Altered [Matlab](./Matlab/) and [Python](./Python/) scripts alike.
